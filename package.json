@@ -1,0 +1,14 @@
+{
+  "name": "brave-tab-dark-mode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A temporary, current-tab dark mode extension for Brave and Chromium.",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-package.js && npm test",
+    "package": "npm run validate && rm -f tab-dark-mode.zip && zip -qr tab-dark-mode.zip manifest.json popup.html popup.css popup.js content-script.js lib icons"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
